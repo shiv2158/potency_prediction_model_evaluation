@@ -1,0 +1,27 @@
+{
+    "roc_auc": 0.5217391304347826,
+    "pr_auc": 0.7620320827769206,
+    "accuracy": 0.6451612903225806,
+    "f1": 0.7755102040816326,
+    "kappa": -0.05572755417956654,
+    "tp": 19,
+    "fp": 7,
+    "tn": 1,
+    "fn": 4,
+    "eval_protocol": "scaffold_GroupShuffleSplit_80_20",
+    "n_train": 141,
+    "n_val": 0,
+    "n_test": 31,
+    "n_test_actives": 23,
+    "n_test_inactives": 8,
+    "tier": "very_small",
+    "runtime_sec": 432.12,
+    "mem_mb": 4268.55078125,
+    "cpu_pct": 8.9,
+    "best_params": {
+        "C": 100.0,
+        "feature_map": "ZZFeatureMap_reps2_8q"
+    },
+    "n_qsvc_train": 141,
+    "qsvc_subset": false
+}

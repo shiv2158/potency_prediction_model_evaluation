@@ -156,4 +156,6 @@ All experiments were executed on the Georgia Tech PACE ICE cluster on a single H
 
 ## Acknowledgments
 
+Thank you to the American Chemical Society for first-place recognition of this research at the 2025 Georgia Science and Engineering Fair for outstanding achievement in chemistry.
+
 Computational resources were provided by the Partnership for an Advanced Computing Environment (PACE) at the Georgia Institute of Technology. The authors acknowledge the use of the H100/H200 GPU nodes within the Instructional Cluster Environment.
